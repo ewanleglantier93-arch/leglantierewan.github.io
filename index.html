@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ewan Leglantier Portfolio</title>
+<meta name="description" content="Ewan Leglantier, Product Owner / Product Manager, chef de projet IT et Business Analyst. 3 ans en squad produit chez Meilleurtaux et Cora, CRM Salesforce, logistique e-commerce et IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE  professionnel, net, confiant : un PO qui livre
+   IDEA   une roadmap produit : le parcours d'Ewan lu comme des releases successives
+   PICTURE photo sur un bloc jaune + roadmap dessinée en grand ; schémas de flux pour chaque projet
+   COLOUR blanc, jaune #ffd400, gris Nardo #686a6c ; gris clair en plans ; nuit #1b1c1d
+   TYPE   Outfit (géométrique, proche de Glacial Indifference du CV)
+   LAYOUT photo à gauche, identité au centre, actions à droite ; chiffres clés ; roadmap pleine largeur ; mobile empilé */
+:root{color-scheme:light;--bg:light-dark(#ffffff,#1b1c1d);--ink:light-dark(#1b1c1d,#f2f2f0);--soft:light-dark(#55575a,#b9bbbd);--v:light-dark(#686a6c,#ffd400);--v2:#686a6c;--y:#ffd400;--dk:#1b1c1d;--lav:light-dark(#ececec,#2c2d2f);--lav2:light-dark(#f6f6f5,#232426);--line:light-dark(#e2e2e2,#3a3b3d)}
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Outfit",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+a{color:inherit}
+img{max-width:100%}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.sub{color:var(--soft);max-width:62ch;margin:10px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--lav);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-weight:700;margin-right:auto}
+nav b span{color:var(--y);-webkit-text-stroke:.5px var(--dk)}
+nav .links{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;color:var(--soft);padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--v)}
+nav a.ncv{background:var(--y);color:var(--dk);padding:6px 14px;border-radius:999px;font-weight:600}
+@media(max-width:700px){nav .links{display:none}}
+</style>
+<nav><div class="bar"><b>Ewan Leglantier<span>.</span></b><div class="links"><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#loisirs">Loisirs</a><a href="#contact">Contact</a><a href="CV-Ewan-Leglantier.pdf" target="_blank" rel="noopener" class="ncv">CV</a></div></div></nav>
+
+<style>
+.hero .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ph{position:relative;aspect-ratio:1;max-width:300px}
+.ph::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--y);border-radius:28px}
+.ph img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:28px;display:block}
+.pill{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;background:var(--y);color:var(--dk);padding:6px 14px;border-radius:999px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#1fbf6a;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.hero h1{font-size:clamp(42px,6vw,72px);margin-top:14px}
+.role{font-size:clamp(19px,2.2vw,24px);font-weight:600;color:var(--soft);margin:8px 0 0}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:10px 0 0;font-size:15px;color:var(--soft)}
+.also b{font-weight:600;color:var(--ink);background:var(--lav);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.lead{max-width:60ch;color:var(--soft);margin:14px 0 0;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink);white-space:nowrap}
+.btn.p{background:var(--y);border-color:var(--y);color:var(--dk)}
+.btn.dk{background:var(--dk);border-color:var(--dk);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+@media(max-width:720px){.hero .in{grid-template-columns:1fr}.ph{max-width:220px}}
+</style>
+<header class="band hero" id="top"><div class="in">
+  <div class="ph"><img src="photo.jpg" alt="Portrait d'Ewan Leglantier" width="640" height="640"></div>
+  <div>
+    <span class="pill"><i></i>Disponible immédiatement · CDI</span>
+    <h1>Ewan Leglantier</h1>
+    <p class="role">Product Owner · Product Manager</p>
+    <p class="also">Ouvert aussi aux postes de <b>Chef de projet IT</b><b>Business Analyst</b></p>
+    <p class="lead">Trois ans en squad Scrum, du CRM Salesforce d'un courtier en crédit à la logistique e-commerce d'un réseau de plus de 60 magasins. Je transforme les besoins métier en produits utilisés au quotidien, et j'utilise l'IA pour prototyper et livrer plus vite.</p>
+    <div class="cta">
+      <a class="btn p" href="mailto:ewan.leglantier93@gmail.com">ewan.leglantier93@gmail.com</a>
+      <a class="btn" href="tel:+33651670272">06 51 67 02 72</a>
+      <a class="btn" href="https://www.linkedin.com/in/leglantierewan/">LinkedIn</a>
+      <a class="btn dk" href="CV-Ewan-Leglantier.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" style="width:18px;height:18px"><path d="M10 3v10m-4-4 4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mon CV (PDF)</a>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.kpi{background:var(--v2);color:#fff}
+.kpi .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.kpi b{color:var(--y);display:block;font-size:clamp(34px,4.5vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.kpi span{display:block;margin-top:8px;color:#e6e7e8;font-size:15px;max-width:24ch}
+@media(max-width:820px){.kpi .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band kpi" aria-label="Chiffres clés" style="padding-block:clamp(28px,4vw,48px)"><div class="in">
+  <div><b>3 ans</b><span>en squad produit chez Meilleurtaux et Cora</span></div>
+  <div><b>+25 %</b><span>de chiffre d'affaires potentiel après la refonte de la prise de rendez-vous</span></div>
+  <div><b>+420</b><span>opportunités par mois avec l'optimisation de la prise de rendez-vous</span></div>
+  <div><b>200+</b><span>recettes fonctionnelles menées avant mise en production</span></div>
+</div></section>
+
+<style>
+.rm h2{margin-bottom:28px}
+.track{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.track::before{content:"";position:absolute;left:0;right:0;top:27px;height:6px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--v) 0 18px,transparent 18px 26px)}
+.ms{position:relative;display:flex;flex-direction:column;gap:12px}
+.dot{width:60px;height:60px;border-radius:50%;background:var(--bg);border:3px solid var(--v);color:var(--v);display:grid;place-items:center;position:relative;z-index:1}
+.dot svg{width:28px;height:28px}
+.ms.now .dot{background:var(--y);border-color:var(--y);color:var(--dk);box-shadow:0 0 0 8px color-mix(in srgb,var(--y) 35%,transparent)}
+.card{background:var(--lav2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;flex:1}
+.card small{display:block;font-size:13px;font-weight:600;color:var(--v)}
+.card b{display:block;font-size:17px;line-height:1.25;margin:4px 0 6px}
+.card p{margin:0;font-size:14px;color:var(--soft);line-height:1.45}
+.ms.now .card{background:var(--y);border-color:var(--y);color:var(--dk)}
+.ms.now .card small,.ms.now .card p{color:#3a3b3d}
+@media(max-width:900px){.track{grid-template-columns:1fr;gap:16px}.track::before{left:27px;right:auto;top:0;bottom:0;width:6px;height:auto;background:repeating-linear-gradient(180deg,var(--v) 0 18px,transparent 18px 26px)}.ms{flex-direction:row;align-items:flex-start;gap:16px}.dot{flex:none}}
+</style>
+<section class="band rm" aria-label="Roadmap du parcours"><div class="in">
+  <h2>Ma roadmap, release par release</h2>
+  <div class="track" id="track"></div>
+</div></section>
+
+<style>
+.exp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(24px,4vw,56px)}
+.jobs{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;padding:24px;border:1px solid var(--line);border-radius:18px}
+.logo{width:76px;height:76px;border-radius:16px;background:var(--lav);display:grid;place-items:center}
+.logo svg{width:48px;height:48px}
+.job h3{font-size:23px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--soft);font-weight:500;margin:4px 0 12px}
+.meta span:first-child{color:var(--v);font-weight:600}
+.job p{margin:0 0 10px}
+.job ul{margin:0 0 12px;padding-left:18px}
+.job li{margin:4px 0}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:10px;margin:4px 0 14px}
+.res div{border-left:4px solid var(--y);background:var(--lav2);border-radius:12px;padding:10px 12px;font-size:14px}
+.res b{display:block;color:var(--ink);font-size:20px;white-space:nowrap}
+.job.small{grid-template-columns:76px minmax(0,1fr);padding:18px 24px}
+@media(max-width:860px){.exp{grid-template-columns:1fr}}
+@media(max-width:520px){.job,.job.small{grid-template-columns:1fr}.logo{width:60px;height:60px}.logo svg{width:38px;height:38px}}
+</style>
+<section class="band" id="parcours" style="background:var(--lav2)"><div class="in exp">
+  <div>
+    <h2>Expériences</h2>
+    <p class="sub">Deux squads Scrum de 6 personnes, deux métiers très différents : le crédit immobilier et la préparation de commandes. La méthode reste la même : partir du terrain, prioriser la valeur, sécuriser chaque livraison.</p>
+  </div>
+  <div class="jobs">
+    <article class="job" style="background:var(--bg)">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="30" rx="6" fill="var(--v2)"/><rect x="11" y="16" width="12" height="4" rx="2" fill="#fff"/><rect x="11" y="24" width="26" height="3" rx="1.5" fill="#fff" opacity=".6"/><rect x="11" y="30" width="18" height="3" rx="1.5" fill="#fff" opacity=".6"/><circle cx="35" cy="18" r="4" fill="#fff"/></svg></div>
+      <div>
+        <h3>Meilleurtaux</h3>
+        <div class="meta"><span>Product Manager / Owner Salesforce</span><span>Sept. 2025 – oct. 2026</span></div>
+        <p>Équipe CRM Crédit, en charge de la stabilité et de la performance du CRM Salesforce. J'adaptais le CRM aux besoins des conseillers crédit pour améliorer la performance des équipes, au sein d'une squad Product Manager, Tech Lead, 3 développeurs et Business Analyst.</p>
+        <div class="res">
+          <div><b>+25 %</b>CA potentiel, refonte de la prise de RDV</div>
+          <div><b>+420</b>opportunités par mois grâce à cette même refonte</div>
+          <div><b>200+</b>recettes fonctionnelles</div>
+        </div>
+        <ul>
+          <li>Recueil des besoins métier, rédaction des user stories et priorisation du backlog sur Jira.</li>
+          <li>Animation des rituels : refinement, sprint planning, daily, rétrospective.</li>
+          <li>Recette fonctionnelle et validation des livraisons, mise en place d'un nouvel environnement de recette.</li>
+          <li>Outil de pilotage capacitaire du CRC de Lille, prototypé avec l'IA.</li>
+        </ul>
+        <div class="tags"><span class="tag">Salesforce</span><span class="tag">Apex</span><span class="tag">Jira</span><span class="tag">Git</span><span class="tag">Postman</span><span class="tag">Claude Code</span></div>
+      </div>
+    </article>
+    <article class="job" style="background:var(--bg)">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M6 18 24 9l18 9v18l-18 9-18-9Z" fill="var(--v2)"/><path d="M6 18l18 9 18-9M24 27v18" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.4"/><path d="M15 13.5 33 22.5v7" fill="none" stroke="#fff" stroke-width="3.2"/></svg></div>
+      <div>
+        <h3>Cora</h3>
+        <div class="meta"><span>Product Owner</span><span>Sept. 2022 – oct. 2024</span></div>
+        <p>Équipe logistique, en charge de l'amélioration continue du logiciel de préparation de commandes des collaborateurs. En lien avec les équipes e-commerce et les équipes terrain de plus de 60 magasins en France.</p>
+        <ul>
+          <li>Arrivé en fin de migration vers les nouveaux terminaux de scan : stabilisation et accompagnement des magasins.</li>
+          <li>Rôle de proxy PO, avec une forte part de RUN : remontée et suivi des bugs, tests utilisateurs, rédaction d'US.</li>
+          <li>Analyse des données opérationnelles pour mesurer l'effet de chaque correction ou évolution sur les préparateurs.</li>
+          <li>Pilotage d'améliorations sur le taux de service, la fiabilité de préparation et les délais de livraison.</li>
+          <li>Création d'un support de référence pour former les préparateurs de commandes.</li>
+        </ul>
+        <div class="tags"><span class="tag">E-commerce</span><span class="tag">Logistique</span><span class="tag">Power BI</span><span class="tag">ePrep@</span><span class="tag">Conduite du changement</span></div>
+      </div>
+    </article>
+    <article class="job small" style="background:var(--bg)">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="14" width="14" height="26" rx="2" fill="var(--v2)"/><rect x="26" y="8" width="14" height="32" rx="2" fill="var(--v2)" opacity=".6"/><path d="M12 20h6M12 26h6M30 14h6M30 20h6M30 26h6" stroke="#fff" stroke-width="2.4"/></svg></div>
+      <div>
+        <h3 style="font-size:20px">Elior Services FM</h3>
+        <div class="meta"><span>Assistant responsable de secteur</span><span>Sept. 2021 – sept. 2022</span></div>
+        <p style="margin:0">Gestion opérationnelle de 15 sites en Île-de-France, en lien avec des clients grands comptes comme EDF, Thales et SNCF.</p>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.ph2{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:26px}
+.star{background:var(--v2);color:#fff;border-radius:24px;padding:clamp(22px,3.5vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(22px,4vw,56px);align-items:center}
+.star .k{display:inline-block;background:var(--y);color:var(--dk);font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.star h3{font-size:clamp(26px,3.2vw,36px)}
+.star p{color:#e6e7e8;margin:12px 0 0}
+.star ul{margin:14px 0 0;padding-left:18px}
+.star li{margin:5px 0}
+.star .imp{margin-top:16px;border-left:4px solid var(--y);background:rgba(255,255,255,.1);border-radius:14px;padding:12px 16px}
+.star .imp b{display:block;margin-bottom:4px}
+.fig{position:relative;min-height:340px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:860px){.star{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projets"><div class="in">
+  <div class="ph2"><h2>Projets</h2><p class="sub" style="margin:0">Cliquez sur un projet pour le voir en détail.</p></div>
+  <article class="star">
+    <div>
+      <span class="k">Projet phare · IA · Meilleurtaux</span>
+      <h3>Pilotage capacitaire en temps réel du centre de relation client</h3>
+      <p>Les managers des 4 équipes du CRC n'avaient aucune vue globale sur la charge des conseillers : les absences étaient dans l'outil RH, les rendez-vous dans Salesforce. Impossible de calculer en direct la capacité restante pour placer de nouveaux créneaux.</p>
+      <ul>
+        <li>Définition du modèle de données et des règles de calcul de la capacité restante.</li>
+        <li>Synchronisation par API REST de l'outil RH (présences, absences) et du CRM (rendez-vous planifiés).</li>
+        <li>Développement accéléré avec Claude Code, du prototype à l'outil utilisé.</li>
+        <li>Indicateurs automatiques par équipe et par collaborateur.</li>
+      </ul>
+      <div class="imp"><b>Impact</b>Vision consolidée et en direct pour les managers, meilleure allocation des créneaux, moins de temps passé à piloter, et un délai de mise en service fortement réduit grâce au prototypage par IA.</div>
+    </div>
+    <div class="fig" id="crc" role="img" aria-label="Schéma : l'outil RH et Salesforce alimentent par API le calcul de capacité, qui produit un tableau de bord pour 4 équipes"><svg></svg></div>
+  </article>
+</div></section>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px;margin-top:22px}
+.ctl .cnt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ctl .bt{display:flex;gap:8px}
+.ctl button{width:48px;height:48px;border-radius:50%;border:2px solid var(--ink);background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.ctl button:hover{background:var(--y);border-color:var(--y)}
+.ctl button:disabled{opacity:.3;cursor:default;background:var(--bg);border-color:var(--ink)}
+.ctl button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.ctl svg{width:20px;height:20px}
+.grid{display:flex;gap:18px;margin-top:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:2px;padding:6px 2px 18px;scrollbar-width:thin;scrollbar-color:var(--v2) transparent;overscroll-behavior-x:contain}
+.grid>.pj{flex:0 0 clamp(280px,31%,380px);scroll-snap-align:start;min-width:0}
+.grid>.pj.act{border-color:var(--dk);box-shadow:0 0 0 1px var(--dk)}
+.pj.act .num{background:var(--y);color:var(--dk)}
+.num{transition:background .25s}
+.grid.drag{scroll-snap-type:none;cursor:grabbing;user-select:none}
+.grid.drag .pj{pointer-events:none}
+@media(hover:hover){.grid{cursor:grab}}
+.num{position:absolute;top:12px;left:12px;z-index:1;width:34px;height:34px;border-radius:50%;background:var(--dk);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:6px}
+.dots button{position:relative;overflow:hidden;min-width:44px;height:36px;padding:0 12px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--soft);font:600 14px "Outfit",system-ui,sans-serif;cursor:pointer;transition:min-width .25s,background .25s}
+.dots button:hover{border-color:var(--ink);color:var(--ink)}
+.dots button.on{min-width:72px;border-color:var(--dk);background:var(--dk);color:#fff}
+.dots button.on::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:var(--p,0%);background:var(--y)}
+.dots button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.auto{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--soft);margin-left:8px}
+.grid::-webkit-scrollbar{height:6px}
+.grid::-webkit-scrollbar-thumb{background:var(--v2);border-radius:3px}
+@media(max-width:640px){.grid>.pj{flex-basis:86%}}
+.pj{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg)}
+.pj .art{height:150px;background:var(--lav);display:grid;place-items:center}
+.pj .art>svg{width:100%;height:100%}
+.pj .bd{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pj small{font-weight:600;color:var(--soft);font-size:13px}
+.pj h3{font-size:21px}
+.pj p{margin:0;color:var(--soft);font-size:15px}
+.pj ul{margin:0;padding-left:18px;font-size:15px}
+.pj li{margin:3px 0}
+.pj .imp{margin-top:auto;border-top:1px solid var(--line);padding-top:12px;font-size:15px}
+.pj .imp b{color:var(--ink);background:linear-gradient(transparent 55%,color-mix(in srgb,var(--y) 70%,transparent) 55%)}
+.note{font-size:13px;color:var(--soft);margin:2px 0 0}
+.pj{position:relative;transition:transform .15s,box-shadow .15s}
+.pj:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
+.pj .open{position:absolute;inset:0;z-index:2;width:100%;background:none;border:0;cursor:pointer;border-radius:20px}
+.pj .open:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.pj .art{position:relative}
+.hint{position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;gap:6px;background:var(--y);color:var(--dk);font-weight:600;font-size:13px;padding:6px 12px 6px 8px;border-radius:999px;box-shadow:0 4px 12px -4px rgba(0,0,0,.3);transition:transform .15s}
+.pj .hint svg{width:18px;height:18px;flex:none}
+.pj:hover .hint{transform:scale(1.06)}
+.more{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;margin-top:4px;align-self:flex-start}
+.more i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--y);transition:transform .15s}
+.more svg{width:16px;height:16px}
+.pj:hover .more i{transform:translateX(4px)}
+dialog{width:min(980px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:24px;background:var(--bg);color:var(--ink);overflow:auto}
+dialog::backdrop{background:rgba(27,28,29,.6);backdrop-filter:blur(3px)}
+.dx{position:sticky;top:12px;float:right;margin:12px 12px 0 0;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:var(--dk);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.dx:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.dart{height:clamp(180px,30vw,280px);background:var(--lav)}
+.dart svg{width:100%;height:100%}
+.dbd{padding:clamp(20px,4vw,44px)}
+.dbd small{font-weight:600;color:var(--soft);font-size:14px}
+.dbd h2{font-size:clamp(28px,4vw,40px);margin:6px 0 0}
+.dbd .dd{font-size:18px;margin:14px 0 0;max-width:68ch}
+.dbd h3{font-size:20px;margin:28px 0 8px;display:flex;align-items:center;gap:10px}
+.dbd h3::before{content:"";width:14px;height:14px;border-radius:4px;background:var(--y);flex:none}
+.dbd p{margin:0;max-width:70ch}
+.dbd ul{margin:0;padding-left:20px;max-width:72ch}
+.dbd li{margin:6px 0}
+.dbd ul.ok{list-style:none;padding:0}
+.dbd ul.ok li{position:relative;padding-left:30px}
+.dbd ul.ok li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--y) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%231b1c1d' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.dk{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.dk div{background:var(--v2);color:#fff;border-radius:14px;padding:12px 18px;font-size:14px}
+.dk b{display:block;color:var(--y);font-size:28px;line-height:1.1;white-space:nowrap}
+.dnav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+.dnav button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:none;color:var(--ink);font:600 15px "Outfit",system-ui,sans-serif;cursor:pointer}
+.dnav button:hover{background:var(--y);border-color:var(--y)}
+.dnav button:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+
+</style>
+<section class="band" style="padding-top:0"><div class="in">
+  <div class="ctl"><span class="cnt" id="cnt" aria-live="polite">6 autres projets</span><div class="bt"><button type="button" id="prv" aria-label="Projets précédents"><svg viewBox="0 0 20 20"><path d="M15 10H5m4-4-4 4 4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" id="nxt" aria-label="Projets suivants"><svg viewBox="0 0 20 20"><path d="M5 10h10m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+  <div class="grid" id="grid" tabindex="0" aria-label="Projets, défilement horizontal"></div>
+  <div class="dots" id="dots" role="group" aria-label="Aller au projet"></div>
+</div></section>
+<dialog id="dlg" aria-labelledby="dlgt"><button class="dx" id="dlgx" type="button" aria-label="Fermer">×</button><div id="dlgc"></div></dialog>
+
+<style>
+.what{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.what>div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:20px}
+.what .ic{width:48px;height:48px;border-radius:14px;background:var(--y);display:grid;place-items:center;margin-bottom:14px}
+.what .ic svg{width:26px;height:26px}
+.what h3{font-size:19px;margin-bottom:6px}
+.what p{margin:0;color:var(--soft);font-size:15px;line-height:1.45}
+.box{margin-top:18px;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.box>h3{font-size:22px;margin-bottom:6px}
+.trow{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 20px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.trow:first-of-type{border-top:0}
+.trow b{font-weight:600;display:flex;align-items:center;gap:10px;padding-top:4px}
+.trow b i{width:10px;height:10px;border-radius:3px;background:var(--y);flex:none}
+.trow .tags .tag{background:var(--lav2);border:1px solid var(--line);font-size:14px;padding:5px 12px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+.row2>.box{margin-top:0}
+.certs{display:grid;gap:12px;margin-top:12px}
+.cert{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;background:var(--lav2);border-radius:16px;padding:14px 16px}
+.cert svg{width:64px;height:64px;display:block}
+.cert b{display:block;line-height:1.25}
+.cert small{color:var(--soft);font-size:13px}
+.edu{list-style:none;margin:12px 0 0;padding:0;position:relative}
+.edu::before{content:"";position:absolute;left:7px;top:10px;bottom:34px;width:2px;background:var(--line)}
+.edu li{position:relative;padding:0 0 18px 32px}
+.edu li:last-child{padding-bottom:0}
+.edu li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--v2)}
+.edu li:first-child::before{background:var(--y);border-color:var(--dk)}
+.edu b{display:block;font-size:17px;line-height:1.3}
+.edu span{color:var(--soft);font-size:15px}
+.lang{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+.lang b{color:var(--ink)}
+@media(max-width:1000px){.what{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.row2{grid-template-columns:1fr}}
+@media(max-width:600px){.what{grid-template-columns:1fr}.trow{grid-template-columns:1fr}}
+</style>
+<section class="band" id="competences" style="background:var(--lav2)"><div class="in">
+  <h2>Compétences, formation, certifications</h2>
+  <p class="sub">Ce que j'apporte à une équipe produit, et les outils avec lesquels je travaille au quotidien.</p>
+  <div class="what">
+    <div><div class="ic"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 20 10 13l4 4 8-10" fill="none" stroke="#1b1c1d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 7h5v5" fill="none" stroke="#1b1c1d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Stratégie et roadmap</h3><p>Définir la vision produit, prioriser la valeur et piloter la roadmap avec le métier.</p></div>
+    <div><div class="ic"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="#1b1c1d" stroke-width="2.6"/><path d="m16 16 6 6" stroke="#1b1c1d" stroke-width="2.6" stroke-linecap="round"/></svg></div><h3>Discovery</h3><p>Entretiens et immersion terrain pour comprendre les vrais irritants des utilisateurs.</p></div>
+    <div><div class="ic"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="3" fill="none" stroke="#1b1c1d" stroke-width="2.6"/><path d="m8.5 13 3 3 6-6.5" fill="none" stroke="#1b1c1d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Delivery et recette</h3><p>User stories, backlog, rituels Scrum et recette fonctionnelle jusqu'à la mise en production.</p></div>
+    <div><div class="ic"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 21V12M11 21V6M17 21v-7M22 21H3" stroke="#1b1c1d" stroke-width="2.6" stroke-linecap="round"/></svg></div><h3>Data et KPI</h3><p>Suivre les indicateurs, mesurer l'effet de chaque livraison et appuyer les décisions.</p></div>
+  </div>
+  <div class="box">
+    <h3>Ma boîte à outils</h3>
+    <div class="trow"><b><i></i>Méthodes</b><div class="tags"><span class="tag">Scrum</span><span class="tag">Kanban</span><span class="tag">SAFe</span><span class="tag">DoR / DoD</span><span class="tag">Rituels agiles</span></div></div>
+    <div class="trow"><b><i></i>Gestion de produit</b><div class="tags"><span class="tag">Jira</span><span class="tag">Xray</span><span class="tag">Confluence</span><span class="tag">Atlas</span><span class="tag">Figma</span></div></div>
+    <div class="trow"><b><i></i>CRM et technique</b><div class="tags"><span class="tag">Salesforce</span><span class="tag">Apex</span><span class="tag">API REST</span><span class="tag">Postman</span><span class="tag">SQL</span><span class="tag">Git / GitHub</span><span class="tag">Micro-services</span></div></div>
+    <div class="trow"><b><i></i>Data et analytics</b><div class="tags"><span class="tag">Power BI</span><span class="tag">QlikSense</span><span class="tag">Contentsquare</span><span class="tag">Piano Analytics</span></div></div>
+    <div class="trow"><b><i></i>IA</b><div class="tags"><span class="tag">Claude Code</span><span class="tag">Skills Claude</span><span class="tag">n8n</span><span class="tag">Prototypage par IA</span></div></div>
+  </div>
+  <div class="row2">
+    <div class="box"><h3>Certifications</h3><div class="certs" id="certs"></div></div>
+    <div class="box"><h3>Formation</h3>
+      <ul class="edu">
+        <li><b>Master Product Manager / Owner</b><span>HETIC · 2025 – 2026</span></li>
+        <li><b>Master Management de Projets Numériques (MITIC)</b><span>Université Gustave Eiffel · 2022 – 2024</span></li>
+        <li><b>Licence pro Management Opérationnel des Organisations</b><span>CFA Descartes · 2021 – 2022</span></li>
+        <li><b>BTS Support à l'Action Managériale</b><span>Lycée Flora Tristan · 2019 – 2021</span></li>
+      </ul>
+      <div class="lang"><span><b>Anglais</b> B1/B2</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.bk{background:var(--v2);color:#fff}
+.bk .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.bk figure{margin:0;position:relative}
+.bk figure::before{content:"";position:absolute;inset:-14px 14px 14px -14px;background:var(--y);border-radius:24px}
+.bk img{position:relative;display:block;width:100%;height:auto;aspect-ratio:1200/1053;object-fit:cover;border-radius:24px}
+.bk .k{display:inline-block;background:var(--y);color:var(--dk);font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.bk p{color:#e6e7e8;margin:14px 0 0;max-width:56ch}
+.bk .lv{font-size:clamp(19px,2.2vw,24px);line-height:1.3;font-weight:600;color:var(--y);margin-top:12px}
+.bk h2{line-height:1.1}
+.par{display:grid;gap:12px;margin-top:22px}
+.par>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:rgba(255,255,255,.08);border-radius:14px;padding:14px}
+.par>div>div{display:block}
+.par b{margin-bottom:2px;line-height:1.3}
+.par span{display:block;line-height:1.45}
+.par svg{width:44px;height:44px}
+.par b{display:block;color:#fff}
+.par span{color:#e6e7e8;font-size:15px}
+@media(max-width:860px){.bk .in{grid-template-columns:1fr}.bk figure{margin-left:14px}}
+</style>
+<section class="band bk" id="loisirs"><div class="in">
+  <figure><img src="basket.jpg" alt="Ewan en match de basket, numéro 7, saluant le public" width="1200" height="1053"></figure>
+  <div>
+    <span class="k">En dehors du bureau</span>
+    <h2>Loisirs</h2>
+    <p class="lv">Basket : joueur à niveau régional, aux portes du national</p>
+    <p>Le basket m'apprend depuis des années ce que je retrouve chaque jour en équipe produit : jouer pour le collectif, lire le jeu vite et rester performant sous pression.</p>
+    <div class="par">
+      <div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#ffd400"/><circle cx="15.5" cy="16" r="4.5" fill="#1b1c1d"/><circle cx="28.5" cy="16" r="4.5" fill="#1b1c1d"/><path d="M8 33a7.5 7.5 0 0 1 15 0ZM21 33a7.5 7.5 0 0 1 15 0Z" fill="#1b1c1d"/></svg><div><b>Le collectif avant tout</b><span>Une équipe gagne quand chacun connaît son rôle, comme une squad Scrum.</span></div></div>
+      <div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#ffd400"/><circle cx="22" cy="22" r="9" fill="none" stroke="#1b1c1d" stroke-width="3"/><circle cx="22" cy="22" r="3" fill="#1b1c1d"/><path d="M22 6v6M22 32v6M6 22h6M32 22h6" stroke="#1b1c1d" stroke-width="3" stroke-linecap="round"/></svg><div><b>Lire le jeu, choisir vite</b><span>Décider en quelques secondes avec l'information disponible, c'est aussi prioriser un backlog.</span></div></div>
+      <div><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#ffd400"/><path d="M11 30l7-8 6 5 9-12" fill="none" stroke="#1b1c1d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Régularité et exigence</b><span>Des entraînements chaque semaine pour progresser, la même discipline que des sprints bien tenus.</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ct{background:var(--y);color:var(--dk)}
+.ct .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+.ct h2{font-size:clamp(32px,5vw,56px)}
+.ct p{font-size:18px;margin:12px 0 0;max-width:52ch;color:#3a3b3d}
+.ct .cta{flex-direction:column;align-items:stretch;margin-top:0}
+.ct .btn{border-color:var(--dk);color:var(--dk)}
+.ct .btn.p{background:var(--dk);border-color:var(--dk);color:var(--y)}
+.ct .mail{font-size:15px;color:#3a3b3d;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:760px){.ct .in{grid-template-columns:1fr}}
+</style>
+<section class="band ct" id="contact"><div class="in">
+  <div>
+    <h2>Je cherche ma prochaine squad produit.</h2>
+    <p>CDI de Product Owner, Product Manager, chef de projet IT ou Business Analyst, disponible tout de suite. Parlons de votre produit.</p>
+  </div>
+  <div class="cta">
+    <a class="btn p" href="CV-Ewan-Leglantier.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" style="width:18px;height:18px"><path d="M10 3v10m-4-4 4 4 4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Télécharger mon CV</a>
+    <a class="btn" href="mailto:ewan.leglantier93@gmail.com">M'écrire un e-mail</a>
+    <a class="btn" href="tel:+33651670272">Appeler le 06 51 67 02 72</a>
+    <a class="btn" href="https://www.linkedin.com/in/leglantierewan/">Me contacter sur LinkedIn</a>
+    <span class="mail">ewan.leglantier93@gmail.com · 06 51 67 02 72</span>
+  </div>
+</div></section>
+<footer><span>Ewan Leglantier · Product Owner / Product Manager · Chef de projet IT · Business Analyst</span><a href="#top">Retour en haut</a></footer>
+
+<script>
+{
+const ic={
+  grad:'<svg viewBox="0 0 28 28"><path d="M2 11 14 5l12 6-12 6Z" fill="currentColor"/><path d="M7 14v6c4 3 10 3 14 0v-6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  ops:'<svg viewBox="0 0 28 28"><rect x="4" y="9" width="8" height="15" rx="1.5" fill="currentColor"/><rect x="15" y="4" width="9" height="20" rx="1.5" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  box:'<svg viewBox="0 0 28 28"><path d="M4 9 14 4l10 5v11l-10 5-10-5Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M4 9l10 5 10-5M14 14v11" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>',
+  crm:'<svg viewBox="0 0 28 28"><rect x="3" y="5" width="22" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 11h12M8 16h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  go:'<svg viewBox="0 0 28 28"><path d="M6 15l5 5L22 8" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+};
+const ms=[
+  {i:'ops',t:'Sept. 2021 – sept. 2022',b:'Assistant responsable de secteur · Elior Services FM',p:'15 sites en Île-de-France, clients grands comptes'},
+  {i:'box',t:'Sept. 2022 – oct. 2024',b:'Product Owner · Cora',p:'Logistique e-commerce, plus de 60 magasins'},
+  {i:'crm',t:'Sept. 2025 – oct. 2026',b:'PM/PO Salesforce · Meilleurtaux',p:'CRM crédit, +420 opportunités par mois'},
+  {i:'go',t:'Aujourd\u2019hui',b:'Prêt pour votre squad',p:'Disponible immédiatement en CDI',now:1}
+];
+document.getElementById('track').innerHTML=ms.map(m=>`<div class="ms${m.now?' now':''}"><div class="dot">${ic[m.i]}</div><div class="card"><small>${m.t}</small><b>${m.b}</b><p>${m.p}</p></div></div>`).join('');
+
+const A='#686a6c',W='#fff';
+const art={
+  rdv:`<svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMid meet"><rect x="40" y="30" width="96" height="92" rx="10" fill="${W}"/><rect x="40" y="30" width="96" height="22" rx="10" fill="${A}"/><g fill="${A}" opacity=".25">${[0,1,2,3].map(r=>[0,1,2,3].map(c=>`<rect x="${50+c*20}" y="${60+r*14}" width="14" height="9" rx="2"/>`).join('')).join('')}</g><rect x="90" y="88" width="14" height="9" rx="2" fill="#ffd400"/><path d="M150 76h40" stroke="${A}" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/><circle cx="226" cy="76" r="34" fill="#ffd400"/><text x="226" y="83" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="20" fill="#1b1c1d">+420</text></svg>`,
+  cr:`<svg viewBox="0 0 300 150"><rect x="44" y="24" width="88" height="104" rx="10" fill="${W}"/><circle cx="66" cy="48" r="10" fill="${A}" opacity=".3"/><rect x="82" y="42" width="40" height="5" rx="2.5" fill="${A}" opacity=".3"/><rect x="82" y="51" width="28" height="5" rx="2.5" fill="${A}" opacity=".3"/>${[70,82,94,106].map((y,i)=>`<rect x="56" y="${y}" width="${64-i*8}" height="5" rx="2.5" fill="${A}" opacity=".18"/>`).join('')}<path d="M144 76h26m-8-8 8 8-8 8" fill="none" stroke="${A}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="182" y="24" width="88" height="104" rx="10" fill="${A}"/><rect x="194" y="38" width="44" height="7" rx="3.5" fill="#fff"/>${[56,70,84,98].map(y=>`<circle cx="199" cy="${y+3}" r="4" fill="#fff"/><rect x="208" y="${y}" width="50" height="6" rx="3" fill="#fff" opacity=".6"/>`).join('')}</svg>`,
+  rec:`<svg viewBox="0 0 300 150">${['Dev','Recette','Prod'].map((t,i)=>`<rect x="${26+i*90}" y="46" width="70" height="58" rx="10" fill="${i==1?A:W}"/><text x="${61+i*90}" y="81" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="14" fill="${i==1?'#fff':A}">${t}</text>`).join('')}<path d="M98 75h16M188 75h16" stroke="${A}" stroke-width="4" stroke-linecap="round"/><circle cx="196" cy="34" r="14" fill="#1fbf6a"/><path d="M189 34l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="151" y="128" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="600" font-size="13" fill="${A}">200+ recettes</text></svg>`,
+  sk:`<svg viewBox="0 0 300 150"><rect x="30" y="34" width="80" height="84" rx="10" fill="${W}"/>${[50,62,74,86].map((y,i)=>`<rect x="42" y="${y}" width="${56-i*7}" height="5" rx="2.5" fill="${A}" opacity=".25"/>`).join('')}<circle cx="150" cy="76" r="22" fill="#ffd400"/><path d="M150 62v28M136 76h28M140 66l20 20M160 66l-20 20" stroke="#1b1c1d" stroke-width="3" stroke-linecap="round"/><path d="M116 76h10M174 76h10" stroke="${A}" stroke-width="4" stroke-linecap="round"/><rect x="190" y="28" width="82" height="42" rx="8" fill="${W}"/><rect x="198" y="38" width="10" height="10" rx="2" fill="#2f7cf6"/><rect x="214" y="40" width="48" height="6" rx="3" fill="${A}" opacity=".3"/><rect x="198" y="54" width="60" height="5" rx="2.5" fill="${A}" opacity=".18"/><rect x="190" y="80" width="82" height="42" rx="8" fill="${W}"/><rect x="198" y="90" width="10" height="10" rx="2" fill="#1fbf6a"/><rect x="214" y="92" width="44" height="6" rx="3" fill="${A}" opacity=".3"/><rect x="198" y="106" width="56" height="5" rx="2.5" fill="${A}" opacity=".18"/></svg>`,
+  vb:`<svg viewBox="0 0 300 150"><path d="M0 112c40-10 70 6 110-2s70-14 110-4 60 4 80 0v44H0Z" fill="${A}" opacity=".35"/><path d="M0 124c50-8 90 6 140-2s90-8 160 0v28H0Z" fill="${A}"/><circle cx="70" cy="40" r="16" fill="#ffd400"/><rect x="120" y="40" width="104" height="56" rx="14" fill="${W}"/><path d="M140 96l-6 14 18-14" fill="${W}"/><circle cx="142" cy="62" r="10" fill="${A}"/><circle cx="139" cy="60" r="2" fill="#fff"/><circle cx="145" cy="60" r="2" fill="#fff"/><rect x="160" y="56" width="52" height="6" rx="3" fill="${A}" opacity=".35"/><rect x="160" y="68" width="38" height="6" rx="3" fill="${A}" opacity=".2"/></svg>`,
+  cub:`<svg viewBox="0 0 300 150"><rect x="0" y="122" width="300" height="28" fill="${A}" opacity=".2"/>${[[40,78],[118,78],[79,40]].map(([x,y],i)=>`<g><rect x="${x}" y="${y}" width="76" height="44" rx="3" fill="${i==2?A:W}"/>${[0,1,2,3,4,5].map(k=>`<rect x="${x+6+k*11.5}" y="${y+6}" width="6" height="32" rx="1" fill="${i==2?'#fff':A}" opacity="${i==2?.25:.18}"/>`).join('')}</g>`).join('')}<rect x="90" y="48" width="54" height="22" rx="3" fill="#fff"/><path d="M96 64l8-7 7 4 9-9 8 6 10-4" fill="none" stroke="${A}" stroke-width="2.5" stroke-linecap="round"/><path d="M228 122V70" stroke="${A}" stroke-width="3"/><circle cx="228" cy="60" r="18" fill="#1fbf6a" opacity=".8"/><circle cx="252" cy="74" r="12" fill="#1fbf6a" opacity=".55"/></svg>`
+};
+const pj=[
+  {a:'rdv',w:'Meilleurtaux · Salesforce',t:'Refonte du parcours de prise de rendez-vous',p:'Étapes redondantes et saisies manuelles ralentissaient le traitement des leads au téléphone et augmentaient le risque d’abandon.',l:['Immersion terrain et entretiens avec les conseillers, cartographie du parcours cible.','Moins de clics, pré-remplissage des données clés, statuts de contact clarifiés.','User stories, priorisation, recette de bout en bout et accompagnement au changement.'],i:'<b>+420 opportunités par mois</b> et <b>+25 %</b> de chiffre d’affaires potentiel, avec des rendez-vous qualifiés calés plus vite.',
+   k:[['+420','opportunités par mois'],['+25 %','de CA potentiel']],
+   d:'Refonte ergonomique et fonctionnelle du processus de prise de rendez-vous dans le CRM Salesforce, pour simplifier le quotidien des conseillers, réduire les points de friction et maximiser le taux de conversion commercial.',
+   pb:'Le parcours historique comportait des étapes redondantes, des saisies manuelles superflues et une navigation peu fluide. Cette complexité ralentissait le traitement des leads au téléphone, augmentait le risque d’abandon et limitait la transformation des opportunités commerciales.',
+   r:['Immersion terrain et entretiens avec les conseillers pour identifier les points de friction et cartographier le parcours utilisateur cible.','Simplification du workflow : moins de clics, pré-remplissage automatique des données clés, statuts de contact clarifiés.','Découpage fonctionnel, rédaction des user stories détaillées et priorisation du backlog au sein de la squad Scrum.','Collaboration étroite avec le Tech Lead et les développeurs pour garantir la fluidité des interactions et l’intégrité des flux de données CRM.','Recette fonctionnelle de bout en bout, tests utilisateurs et accompagnement au changement auprès des conseillers.'],
+   im:['+420 opportunités par mois et +25 % de chiffre d’affaires potentiel.','Gain d’efficacité immédiat et charge mentale réduite pendant les appels.','Temps moyen pour caler un rendez-vous qualifié raccourci.']},
+  {a:'cr',w:'Meilleurtaux · Salesforce',t:'Comptes rendus d’entretien automatiques',p:'Rédiger la synthèse après chaque rendez-vous prenait du temps aux conseillers et la qualité variait d’un conseiller à l’autre.',l:['Ateliers métier pour standardiser la structure des comptes rendus.','Nouveau composant intégré aux fiches client Salesforce, données synchronisées et historisées.','Recette, tests utilisateurs, mise en production et formation des conseillers.'],i:'<b>Moins d’administratif</b>, des clients informés tout de suite et des données plus fiables.',
+   d:'Cadrage, conception et déploiement d’une fonctionnalité qui génère automatiquement les comptes rendus d’entretien, intégrée directement dans Salesforce pour les conseillers financiers.',
+   pb:'La rédaction manuelle des synthèses après rendez-vous était une charge administrative chronophage. Les délais de transmission aux clients variaient et la qualité du suivi commercial n’était pas homogène.',
+   r:['Recueil du besoin et animation d’ateliers avec les équipes métier pour standardiser la structure des comptes rendus.','Rédaction des spécifications fonctionnelles et des user stories, priorisation dans le backlog de la squad.','Intégration au cœur des objets et parcours Salesforce : synchronisation des données client, qualification de l’échange et historisation.','Pilotage de la recette, des tests utilisateurs et validation des mises en production.','Accompagnement au changement et formation des conseillers à la prise en main.'],
+   im:['Temps de traitement administratif après entretien nettement réduit.','Expérience client améliorée grâce à une restitution immédiate, claire et homogène.','Meilleure traçabilité et données plus fiables dans Salesforce.']},
+  {a:'rec',w:'Meilleurtaux · Qualité',t:'Nouvel environnement de recette',p:'Sans environnement isolé et représentatif de la production, chaque mise en production risquait des régressions.',l:['Stratégie de recette, DoR et DoD définis avec le Tech Lead.','Sandbox Salesforce et jeux de données anonymisés fidèles aux parcours crédit.','Plans de tests et campagnes de non-régression sur Jira et Confluence.'],i:'<b>200+ recettes</b> menées, moins d’anomalies en production et des releases plus sereines.',
+   k:[['200+','recettes de bout en bout']],
+   d:'Cadrage et mise en place d’un environnement de recette (Sandbox / Staging) standardisé et sécurisé, pour accélérer la validation fonctionnelle et fiabiliser les mises en production du CRM Salesforce.',
+   pb:'Sans cadre de recette isolé et représentatif de la production, les mises en production risquaient d’être instables, les retours des utilisateurs métier arrivaient tard et les régressions étaient détectées trop tard.',
+   r:['Définition de la stratégie de recette et formalisation des critères d’acceptation (DoR / DoD) avec le Tech Lead et la squad.','Cadrage de l’isolation des environnements : Sandbox Salesforce, jeux de données de test anonymisés et cohérents avec les parcours crédit.','Structuration des plans de tests fonctionnels et des campagnes de non-régression sur Jira et Confluence.','Coordination entre l’équipe tech (déploiements Git / Apex) et les référents métier pour les phases d’UAT.','Exécution et suivi de plus de 200 recettes de bout en bout avant les mises en production.'],
+   im:['Nettement moins d’anomalies et de régressions après mise en production.','Cycle de release accéléré et confiance renforcée des équipes métier.','Vélocité de la squad améliorée grâce à des sessions de test plus fluides et reproductibles.']},
+  {a:'sk',w:'IA · Productivité de la squad',t:'Skills Claude pour les user stories et les tests',p:'Rédiger user stories et cas de test est répétitif et prend une grande part du temps du PO.',l:['Skills Claude qui transforment un besoin métier en user story au format de l’équipe, avec critères d’acceptation.','Génération des cas de test associés dans Xray, liés au ticket Jira.','Prochaine étape : automatiser l’exécution des tests répétitifs.'],i:'<b>Plus de temps</b> pour le terrain et la priorisation, des tickets homogènes d’un sprint à l’autre.',
+   d:'Des skills Claude, des instructions réutilisables que l’IA applique à chaque fois, pour automatiser les tâches les plus répétitives du Product Owner.',
+   pb:'La rédaction des user stories et des cas de test suit toujours le même format, mais prend une part importante du temps du PO, au détriment du terrain et de la priorisation. Le niveau de détail varie aussi d’un ticket à l’autre.',
+   r:['Formalisation du format de user story de l’équipe (rôle, besoin, valeur, critères d’acceptation) dans un skill Claude.','Un besoin métier décrit en quelques lignes devient une user story complète, prête pour le refinement.','Un second skill génère les cas de test associés dans Xray, liés au ticket Jira.','Prochaine étape : automatiser l’exécution des tests répétitifs.'],
+   im:['Plus de temps consacré aux utilisateurs et à la priorisation.','Des tickets homogènes et complets d’un sprint à l’autre.','L’IA intégrée concrètement dans le quotidien de la squad.']},
+  {a:'vb',w:'HETIC · Appel d’offres',t:'Vacances Bleues : réinventer l’expérience digitale',p:'Projet mené comme un vrai appel d’offres en équipe de 4. Diagnostic : tunnel de réservation trop long et peu d’accompagnement, face à des concurrents déjà équipés d’IA.',l:['Analyse concurrentielle et audit UX.','Refonte du parcours d’achat : plus simple, plus rapide, plus rassurant.','« Bloubi », assistant IA conçu avec n8n pour guider familles, seniors et clients B2B avant, pendant et après le séjour.'],i:'<b>Soutenance</b> devant un jury d’experts de Vacances Bleues et de l’agence ARNEO.',
+   d:'Projet d’école mené comme un véritable appel d’offres pour le groupe Vacances Bleues, en équipe de 4. La question posée : comment Vacances Bleues peut-elle réinventer son expérience client digitale et renforcer sa compétitivité ?',
+   pb:'Après une analyse de la concurrence et un audit UX, le diagnostic était clair : un tunnel de réservation trop long et un manque d’accompagnement personnalisé, alors que les concurrents utilisent déjà l’IA.',
+   r:['Analyse concurrentielle et audit UX du parcours existant.','Optimisation UX : refonte du parcours d’achat pour le rendre plus simple, plus rapide et plus rassurant.','Innovation IA : création de « Bloubi », un assistant conçu avec n8n pour guider tous les profils de clients (familles, B2B, seniors) avant, pendant et après leur séjour.','Défense du plan d’action en conditions réelles devant un jury.'],
+   im:['Soutenance devant la responsable e-commerce et digital de Vacances Bleues et deux responsables de l’agence ARNEO (expérience digitale et innovation).','Une recommandation complète : diagnostic, refonte UX et assistant IA.']},
+  {a:'cub',w:'Université Gustave Eiffel',t:'Make the Cub',p:'Avec la start-up Innov’acteur et la mairie de Noisy-le-Grand : des espaces de travail éphémères dans des conteneurs recyclés, adaptés aux besoins de chaque ville.',l:['Coworking, salles d’innovation numérique et salles de réunion modulables.','Données de la ville projetées en temps réel sur les façades, conférences et afterworks.','Matériaux recyclés et gestion intelligente de l’énergie.'],i:'<b>Ville intelligente</b> : innovation urbaine, mobilité durable et inclusion numérique.',
+   d:'Projet mené avec la start-up Innov’acteur et la mairie de Noisy-le-Grand : proposer des espaces de travail innovants dans des conteneurs recyclés, aménagés selon les besoins de chaque commune.',
+   pb:'Les villes cherchent des lieux pour attirer startups, freelances et citoyens autour de l’innovation, sans construire de bâtiment permanent.',
+   r:['Conteneurs modulables : coworking, salles d’innovation équipées d’outils numériques, salles de réunion.','Lieu éphémère installé selon les préférences de chaque ville pour renforcer son attractivité.','Données de la ville projetées en temps réel sur les façades des conteneurs.','Programme d’événements (conférences, afterworks) pour favoriser les rencontres.','Matériaux recyclés et technologies vertes pour une gestion intelligente de l’énergie.'],
+   im:['Un espace collaboratif accessible à tous : citoyens, startups, freelances, entrepreneurs.','Une contribution à la ville intelligente : innovation urbaine, mobilité durable et inclusion numérique.']}
+];
+document.getElementById('grid').innerHTML=pj.map((x,n)=>`<article class="pj"><button class="open" type="button" data-n="${n}" aria-label="Voir le détail : ${x.t}"></button><div class="art" aria-hidden="true"><span class="num">${n+1}</span>${art[x.a]}<span class="hint"><svg viewBox="0 0 20 20"><path d="M11 4h5v5M16 4l-6 6M9 5H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h9a1 1 0 0 0 1-1v-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Détails</span></div><div class="bd"><small>${x.w}</small><h3>${x.t}</h3><p>${x.p}</p><ul>${x.l.map(s=>`<li>${s}</li>`).join('')}</ul><div class="imp">${x.i}</div><span class="more">Voir le projet en détail <i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10h10m-4-4 4 4-4 4" fill="none" stroke="#1b1c1d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span></div></article>`).join('');
+const gr=document.getElementById('grid'),prv=document.getElementById('prv'),nxt=document.getElementById('nxt'),cnt=document.getElementById('cnt');
+const cards=()=>[...gr.children];
+const firstVis=()=>{const g=gr.getBoundingClientRect().left;const cs=cards();const k=cs.findIndex(c=>c.getBoundingClientRect().left>=g-12);return k<0?cs.length-1:k};
+prv.addEventListener('click',()=>{setCur(cur-1);hold()});nxt.addEventListener('click',()=>{setCur(cur+1);hold()});
+gr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();setCur(Math.min(cur+1,pj.length-1));hold()}if(e.key==='ArrowLeft'){e.preventDefault();setCur(Math.max(cur-1,0));hold()}});
+const dots=document.getElementById('dots');
+dots.innerHTML=pj.map((x,n)=>`<button type="button" data-d="${n}" aria-label="Projet ${n+1} : ${x.t}">${n+1}</button>`).join('');
+let cur=0,progUntil=0;
+const mark=()=>{cards().forEach((c,n)=>c.classList.toggle('act',n===cur));[...dots.children].forEach((b,n)=>{b.classList.toggle('on',n===cur);b.setAttribute('aria-current',n===cur?'true':'false')});cnt.textContent=`Projet ${cur+1} sur ${pj.length}`;prv.disabled=cur===0;nxt.disabled=cur===pj.length-1};
+const toCard=(n,sm=true)=>{const c=cards()[n];progUntil=performance.now()+900;gr.scrollTo({left:c.offsetLeft-cards()[0].offsetLeft,behavior:sm?'smooth':'auto'})};
+const setCur=(n,sm=true)=>{cur=(n+pj.length)%pj.length;mark();toCard(cur,sm)};
+dots.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){setCur(+b.dataset.d);hold()}});
+gr.addEventListener('scroll',()=>{if(performance.now()<progUntil)return;requestAnimationFrame(()=>{const max=gr.scrollWidth-gr.clientWidth;const k=firstVis();if(gr.scrollLeft>=max-4&&cur>=k)return;cur=k;mark()})},{passive:true});
+mark();
+/* autoplay */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const STEP=4500;let t0=performance.now(),paused=false,holdUntil=0,inView=true;
+const hold=(ms=8000)=>{holdUntil=performance.now()+ms;t0=performance.now()};
+const tick=now=>{
+  const idle=!paused&&now>holdUntil&&inView&&!dlg.open&&!document.hidden;
+  const on=dots.querySelector('.on');
+  const pr=idle?Math.min(1,(now-t0)/STEP):0;
+  if(on)on.style.setProperty('--p',(pr*100)+'%');
+  if(idle&&now-t0>=STEP){setCur(cur+1);t0=now}
+  if(!idle)t0=now;
+  requestAnimationFrame(tick)};
+if(!reduce)requestAnimationFrame(tick);
+['mouseenter','focusin','touchstart'].forEach(ev=>gr.addEventListener(ev,()=>{paused=true},{passive:true}));
+['mouseleave','focusout'].forEach(ev=>gr.addEventListener(ev,()=>{paused=false;hold(1500)}));
+gr.addEventListener('touchend',()=>{paused=false;hold()},{passive:true});
+const vio=new IntersectionObserver(es=>{inView=es[0].isIntersecting});vio.observe(gr);
+/* mouse drag */
+let dx=null,moved=false;
+gr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;dx={x:e.clientX,l:gr.scrollLeft};moved=false});
+addEventListener('pointermove',e=>{if(!dx)return;const d=e.clientX-dx.x;if(Math.abs(d)>6&&!moved){moved=true;gr.classList.add('drag')}if(moved)gr.scrollLeft=dx.l-d});
+addEventListener('pointerup',()=>{if(!dx)return;dx=null;if(moved){gr.classList.remove('drag');const g=gr.getBoundingClientRect().left;let best=0,bd=1e9;cards().forEach((c,n)=>{const v=Math.abs(c.getBoundingClientRect().left-g);if(v<bd){bd=v;best=n}});setCur(best);hold();setTimeout(()=>{moved=false},0)}});
+const dlg=document.getElementById('dlg'),dc=document.getElementById('dlgc');
+const openP=n=>{const x=pj[n];
+  dc.innerHTML=`<div class="dart" aria-hidden="true">${art[x.a]}</div><div class="dbd"><small>Projet ${n+1} sur ${pj.length} · ${x.w}</small><h2 id="dlgt">${x.t}</h2><p class="dd">${x.d}</p>${x.k?`<div class="dk">${x.k.map(k=>`<div><b>${k[0]}</b>${k[1]}</div>`).join('')}</div>`:''}<h3>Problématique</h3><p>${x.pb}</p><h3>Ce que j’ai fait</h3><ul>${x.r.map(s=>`<li>${s}</li>`).join('')}</ul><h3>Impact</h3><ul class="ok">${x.im.map(s=>`<li>${s}</li>`).join('')}</ul><div class="dnav"><button type="button" data-go="${(n+pj.length-1)%pj.length}">← Projet précédent</button><button type="button" data-go="${(n+1)%pj.length}">Projet suivant →</button></div></div>`;
+  if(!dlg.open)dlg.showModal();dlg.scrollTop=0;dc.scrollTop=0;document.body.style.overflow='hidden';};
+document.getElementById('grid').addEventListener('click',e=>{if(moved){e.preventDefault();return}const b=e.target.closest('.open');if(b)openP(+b.dataset.n);},true);
+dc.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)openP(+b.dataset.go);});
+document.getElementById('dlgx').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+dlg.addEventListener('close',()=>{document.body.style.overflow='';});
+
+const badge=(c,l1,l2)=>`<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="${c}"/><circle cx="32" cy="32" r="25" fill="none" stroke="#ffd400" stroke-width="2"/><text x="32" y="${l2?30:37}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="14" fill="#fff"${l1.length>3?' textLength="31" lengthAdjust="spacingAndGlyphs"':''}>${l1}</text>${l2?`<text x="32" y="44" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="600" font-size="${l2.length>3?9:13}" fill="#ffd400"${l2.length>3?' textLength="30" lengthAdjust="spacingAndGlyphs"':''}>${l2}</text>`:''}</svg>`;
+const cs=[
+  {c:'#1b1c1d',a:'PSPO',b2:'I',b:'Professional Scrum Product Owner I',o:'Scrum.org'},
+  {c:'#686a6c',a:'PSM',b2:'AI',b:'Professional Scrum Master · AI Essentials',o:'Scrum.org'},
+  {c:'#3a3b3d',a:'SAFe',b2:'AGILIST',b:'Leading SAFe · SAFe Agilist',o:'Scaled Agile'}
+];
+document.getElementById('certs').innerHTML=cs.map(x=>`<div class="cert">${badge(x.c,x.a,x.b2)}<div><b>${x.b}</b><small>${x.o}</small></div></div>`).join('');
+
+const s=document.querySelector('#crc svg');
+const draw=()=>{
+  const Wd=s.clientWidth,H=s.clientHeight;if(!Wd||!H)return;
+  const narrow=Wd<420,bw=narrow?Wd*.42:Wd*.34,bh=52;
+  const lx=8,rx=Wd-bw-8,cy=H/2;
+  const box=(x,y,w,h,t,sub,fill,ink)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="${fill}"/><text x="${x+w/2}" y="${y+h/2-(sub?3:-5)}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="15" fill="${ink}">${t}</text>${sub?`<text x="${x+w/2}" y="${y+h/2+15}" text-anchor="middle" font-family="Outfit,sans-serif" font-size="13" fill="${ink}">${sub}</text>`:''}`;
+  const y1=cy-bh-34,y2=cy+34;
+  const mx=Wd/2,mw=narrow?Wd*.36:Wd*.22;
+  const dashX=rx,dashY=cy-74,dashH=148;
+  let o='';
+  if(narrow){
+    const bw2=(Wd-28)/2,r=Math.min(46,H*.14),ccy=H*.47;
+    o+=box(8,8,bw2,bh,'Outil RH','absences','#ffffff','#686a6c')+box(20+bw2,8,bw2,bh,'Salesforce','rendez-vous','#ffffff','#686a6c');
+    o+=`<path d="M${8+bw2/2} ${8+bh}Q${8+bw2/2} ${ccy} ${Wd/2-r} ${ccy}M${20+bw2*1.5} ${8+bh}Q${20+bw2*1.5} ${ccy} ${Wd/2+r} ${ccy}M${Wd/2} ${ccy+r}V${H-58}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 6" opacity=".8"/>`;
+    o+=`<circle cx="${Wd/2}" cy="${ccy}" r="${r}" fill="#ffd400"/><text x="${Wd/2}" y="${ccy-2}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="14" fill="#1b1c1d">Calcul</text><text x="${Wd/2}" y="${ccy+15}" text-anchor="middle" font-family="Outfit,sans-serif" font-size="13" fill="#1b1c1d">capacité</text>`;
+    o+=box(Wd*.12,H-58,Wd*.76,50,'Tableau de bord','4 équipes','#ffffff','#686a6c');
+    s.setAttribute('viewBox',`0 0 ${Wd} ${H}`);s.innerHTML=o;return;
+  }
+  o+=box(lx,y1,bw*.9,bh,'Outil RH','absences, congés','#ffffff','#686a6c');
+  o+=box(lx,y2,bw*.9,bh,'Salesforce','rendez-vous','#ffffff','#686a6c');
+  const cx0=lx+bw*.9;
+  o+=`<path d="M${cx0} ${y1+bh/2}C${cx0+30} ${y1+bh/2} ${mx-mw/2-30} ${cy} ${mx-mw/2} ${cy}M${cx0} ${y2+bh/2}C${cx0+30} ${y2+bh/2} ${mx-mw/2-30} ${cy} ${mx-mw/2} ${cy}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 6" opacity=".8"/>`;
+  o+=`<text x="${mx}" y="${cy-mw/2-14}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="600" font-size="13" fill="#ffffff">API REST</text>`;
+  o+=`<circle cx="${mx}" cy="${cy}" r="${mw/2}" fill="#ffd400"/><circle cx="${mx}" cy="${cy}" r="${mw/2-6}" fill="none" stroke="#1b1c1d" stroke-opacity=".3" stroke-dasharray="3 5"/><text x="${mx}" y="${cy-2}" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="14" fill="#1b1c1d">Calcul</text><text x="${mx}" y="${cy+15}" text-anchor="middle" font-family="Outfit,sans-serif" font-size="13" fill="#1b1c1d">capacité</text>`;
+  if(!narrow){
+    const dw=Wd-dashX-8;
+    o+=`<path d="M${mx+mw/2} ${cy}H${dashX}" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 6" opacity=".8"/>`;
+    o+=`<rect x="${dashX}" y="${dashY}" width="${dw}" height="${dashH}" rx="12" fill="#fff"/><text x="${dashX+14}" y="${dashY+24}" font-family="Outfit,sans-serif" font-weight="700" font-size="14" fill="#686a6c">Capacité par équipe</text>`;
+    [.82,.55,.68,.35].forEach((v,i)=>{const yy=dashY+42+i*25,bx=dashX+40,bwid=dw-56;o+=`<text x="${dashX+14}" y="${yy+11}" font-family="Outfit,sans-serif" font-size="13" fill="#55575a">E${i+1}</text><rect x="${bx}" y="${yy}" width="${bwid}" height="14" rx="7" fill="#ececec"/><rect x="${bx}" y="${yy}" width="${bwid*v}" height="14" rx="7" fill="#686a6c"/>`});
+  }else{
+    o+=`<path d="M${mx} ${cy+mw/2}V${H-60}" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 6"/>`;
+    o+=box(Wd*.15,H-58,Wd*.7,50,'Tableau de bord','4 équipes','#ffffff','#686a6c');
+  }
+  s.setAttribute('viewBox',`0 0 ${Wd} ${H}`);s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
